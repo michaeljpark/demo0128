@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- HOME VIEW -->
+        <div id="home-view" class="view nav-view">
+            <div class="home-header">
+                <span class="greeting">Good Evening</span>
+                <div class="header-icons">
+                    <i class="fas fa-bell"></i>
+                    <i class="fas fa-history"></i>
+                    <i class="fas fa-cog"></i>
+                </div>
+            </div>
+
+            <!-- Recently Played Grid -->
+            <div class="recent-grid">
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=1" alt="Album">
+                    <span>Liked Songs</span>
+                </div>
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=2" alt="Album">
+                    <span>On Repeat</span>
+                </div>
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=3" alt="Album">
+                    <span>Discover Weekly</span>
+                </div>
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=4" alt="Album">
+                    <span>Daily Mix 1</span>
+                </div>
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=5" alt="Album">
+                    <span>Release Radar</span>
+                </div>
+                <div class="recent-card">
+                    <img src="https://picsum.photos/100/100?random=6" alt="Album">
+                    <span>Top Hits</span>
+                </div>
+            </div>
+
+            <!-- Made For You Section -->
+            <h2 class="section-title">Made For You</h2>
+            <div class="horizontal-scroll">
+                <div class="album-card">
+                    <img src="https://picsum.photos/150/150?random=7" alt="Album">
+                    <p class="card-title">Chill Mix</p>
+                    <p class="card-desc">Julia Michaels, Lauv, Troye Sivan...</p>
+                </div>
+                <div class="album-card">
+                    <img src="https://picsum.photos/150/150?random=8" alt="Album">
+                    <p class="card-title">Pop Mixing</p>
+                    <p class="card-desc">Features the latest trending tracks.</p>
+                </div>
+                <div class="album-card">
+                    <img src="https://picsum.photos/150/150?random=9" alt="Album">
+                    <p class="card-title">Indie Waves</p>
+                    <p class="card-desc">Soft, calm and easy going indie.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEARCH VIEW -->
+        <div id="search-view" class="view nav-view" style="display: none;">
+            <h2 class="view-header-title">Search</h2>
+            
+            <div class="search-bar-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" placeholder="Artists, songs, or podcasts">
+            </div>
+
+            <div class="browse-section">
+                <h3 class="section-subtitle">Browse all</h3>
+                <div class="browse-grid">
+                    <div class="browse-card" style="background-color: #e13300;">
+                        <span>Podcasts</span>
+                        <img src="https://picsum.photos/60/60?random=10" alt="">
+                    </div>
+                    <div class="browse-card" style="background-color: #1e3264;">
+                        <span>Made For You</span>
+                        <img src="https://picsum.photos/60/60?random=11" alt="">
+                    </div>
+                    <div class="browse-card" style="background-color: #8d67ab;">
+                        <span>Charts</span>
+                        <img src="https://picsum.photos/60/60?random=12" alt="">
+                    </div>
+                    <div class="browse-card" style="background-color: #e8115b;">
+                        <span>New Releases</span>
+                        <img src="https://picsum.photos/60/60?random=13" alt="">
+                    </div>
+                    <div class="browse-card" style="background-color: #148a08;">
+                        <span>Discover</span>
+                        <img src="https://picsum.photos/60/60?random=14" alt="">
+                    </div>
+                    <div class="browse-card" style="background-color: #509bf5;">
+                        <span>Concerts</span>
+                        <img src="https://picsum.photos/60/60?random=15" alt="">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Spacer for bottom elements -->
+            <div style="height: 120px;"></div>
+        </div>
+
+        <!-- LIBRARY VIEW -->
+        <div id="library-view" class="view nav-view" style="display: none;">
+            <div class="library-header">
+                <div class="user-block">
+                    <span class="user-avatar">J</span>
+                    <span class="library-title">Your Library</span>
+                </div>
+                <div class="header-icons">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-plus"></i>
+                </div>
+            </div>
+
+            <div class="filter-pills">
+                <span class="pill active">Playlists</span>
+                <span class="pill">Artists</span>
+                <span class="pill">Albums</span>
+            </div>
+
+            <div class="library-list">
+                <div class="lib-item">
+                    <div class="lib-img-box type-liked">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="lib-info">
+                        <span class="lib-name">Liked Songs</span>
+                        <span class="lib-sub">Playlist • 430 songs</span>
+                    </div>
+                </div>
+                <div class="lib-item">
+                    <img src="https://picsum.photos/60/60?random=20" class="lib-img" alt="">
+                    <div class="lib-info">
+                        <span class="lib-name">Summer Vibes 2024</span>
+                        <span class="lib-sub">Playlist • Joong</span>
+                    </div>
+                </div>
+                <div class="lib-item">
+                    <img src="https://picsum.photos/60/60?random=21" class="lib-img" alt="">
+                    <div class="lib-info">
+                        <span class="lib-name">Coding Focus</span>
+                        <span class="lib-sub">Playlist • Copilot</span>
+                    </div>
+                </div>
+                <div class="lib-item">
+                    <img src="https://picsum.photos/60/60?random=22" class="lib-img round" alt="">
+                    <div class="lib-info">
+                        <span class="lib-name">The Weeknd</span>
+                        <span class="lib-sub">Artist</span>
+                    </div>
+                </div>
+                <div class="lib-item">
+                    <img src="https://picsum.photos/60/60?random=23" class="lib-img" alt="">
+                    <div class="lib-info">
+                        <span class="lib-name">After Hours</span>
+                        <span class="lib-sub">Album • The Weeknd</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spacer for bottom elements -->
+            <div style="height: 120px;"></div>
+        </div>
+
+        <!-- Mini Player & Nav (Global) -->
+        <div class="mini-player" id="mini-player-btn">
+            <div class="mini-left">
+                <img src="https://picsum.photos/400/400" alt="Art" class="mini-art">
+                <div class="mini-info">
+                    <span class="mini-title">Remedy</span>
+                    <span class="mini-artist">Annie Schindel</span>
+                </div>
+            </div>
+            <div class="mini-controls">
+                <i class="fas fa-heart mini-icon"></i>
+                <i class="fas fa-play mini-icon"></i>
+            </div>
+            <div class="mini-progress-bar"></div>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="nav-item active" data-target="home-view">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </div>
+            <div class="nav-item" data-target="search-view">
+                <i class="fas fa-search"></i>
+                <span>Search</span>
+            </div>
+            <div class="nav-item" data-target="library-view">
+                <i class="fas fa-book"></i>
+                <span>Library</span>
+            </div>
+        </div>
+        <div id="full-player-view" class="view player-view active">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <button class="icon-btn" id="close-player-btn"><i class="fas fa-chevron-down"></i></button>
+                <span class="now-playing-text">Now Playing</span>
+                <button class="icon-btn"><i class="fas fa-sliders-h"></i></button>
+            </div>
+
+            <!-- Album Art -->
+            <div class="album-art-container">
+                <img src="https://picsum.photos/400/400" alt="Album Art" class="album-art">
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <div class="text-info">
+                    <h2 class="song-title">Remedy</h2>
+                    <p class="artist-name">Annie Schindel</p>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-area">
+                <div class="progress-bar">
+                    <div class="progress-current" style="width: 45%;"></div>
+                    <div class="progress-handle" style="left: 45%;"></div>
+                </div>
+                <div class="time-info">
+                    <span class="current-time">1:46</span>
+                    <span class="total-time">3:40</span>
+                </div>
+            </div>
+
+            <!-- Controls Row 1 (Add/Heart) -->
+            <div class="controls-row-secondary">
+                <button class="icon-btn secondary"><i class="fas fa-music"></i></button>
+                <button class="icon-btn secondary heart-btn"><i class="fas fa-heart"></i></button>
+            </div>
+
+            <!-- Up Next Section -->
+            <div class="up-next-container">
+                <div class="up-next-header">
+                    <span class="up-next-label">UP NEXT</span>
+                    <button class="icon-btn small"><i class="fas fa-list-ul"></i></button>
+                </div>
+                <div class="playlist-item">
+                    <span class="playlist-song">I'm Fine</span>
+                    <span class="playlist-artist">Ashe</span>
+                    <span class="playlist-time">2:16</span>
+                </div>
+                <div class="playlist-item">
+                    <span class="playlist-song">Drown</span>
+                    <span class="playlist-artist">Dabin</span>
+                    <span class="playlist-time">4:19</span>
+                </div>
+            </div>
+
+            <!-- Main Controls -->
+            <div class="main-controls">
+                <button class="control-btn shuffle"><i class="fas fa-random"></i></button>
+                <button class="control-btn prev"><i class="fas fa-step-backward"></i></button>
+                <button class="play-pause-btn">
+                    <i class="fas fa-pause"></i>
+                </button>
+                <button class="control-btn next"><i class="fas fa-step-forward"></i></button>
+                <button class="control-btn repeat"><i class="fas fa-sync-alt"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
